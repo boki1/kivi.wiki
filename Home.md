@@ -1,0 +1,36 @@
+[![Kivi logo](https://i.postimg.cc/PxHqD9Y9/kiwi.png)](https://postimg.cc/2qHmRHH7)
+
+
+Welcome to **The Kivi programming language** wiki!
+==========================
+
+Shortcuts
+-----------------
+* [Building]()
+* [Features]()
+* [Tutorial]()
+* [Documentation]()
+
+What is it?
+-----------------
+
+Kivi is a **compiler** under active development. It has educational purposes only. Kivi is designed to process a (currently) simplified C-like language, classified as procedural imperative general purpose programming language.
+
+Why does this exist?
+-----------------
+
+Kivi is initially started as a *Software development* school project at ELSYS. The principle objectives for us, the creators, are to learn about the fundamental ideas and design principles associated with compiler and programming language design. 
+
+What doesn't it do?
+-----------------
+
+It is not intended as a _useful_ programming language in a real project.
+Although Kivi has a lot of similarities to the C programming language, is not intended to be an alternative implementation of _any C compiler_. 
+
+How to use it?
+-----------------
+Check the [`Build`]() page for detailed instructions.
+
+Features
+-----------------
+Check the [`Features`]() page for in depth listing.
