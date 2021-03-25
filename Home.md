@@ -6,11 +6,11 @@ Welcome to **The Kivi programming language** wiki!
 
 Shortcuts
 -----------------
-* [Building]()
-* [Features]()
-* [Tutorial]()
-* [Documentation]()
-* [Official assignement]()
+* [Building](https://github.com/boki1/kivi/wiki/Building)
+* [Features](https://github.com/boki1/kivi/wiki/Features)
+* [Tutorial](https://github.com/boki1/kivi/wiki/Tutorial)
+* [Documentation](https://github.com/boki1/kivi/wiki/Code-Documentation)
+* [Official assignement](https://github.com/boki1/kivi/wiki/Assignment)
 
 What is Kivi?
 -----------------
@@ -30,8 +30,8 @@ Although Kivi has a lot of similarities to the C programming language, is not in
 
 How to Kivi?
 -----------------
-Check the [`Build`]() page for detailed instructions.
+Check the [`Build`](https://github.com/boki1/kivi/wiki/Building) page for detailed instructions.
 
 What in Kivi?
 -----------------
-Check the [`Features`]() page for an in depth listing.
+Check the [`Features`](https://github.com/boki1/kivi/wiki/Features) page for an in depth listing.
