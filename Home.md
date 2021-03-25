@@ -10,6 +10,7 @@ Shortcuts
 * [Features]()
 * [Tutorial]()
 * [Documentation]()
+* [Official assignement]()
 
 What is Kivi?
 -----------------
