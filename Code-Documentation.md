@@ -1,28 +1,6 @@
 Documentation
 ============
 
-## Introduction
+Documentation is provided within the code itself and is generated as a static webpage using [doxygen](https://github.com/doxygen/doxygen).
 
-Compiler components
-Tools
-
-## Front-end
-
-**Lexer**
-
-tool: _re2c_\
-file with tokens
-
-**Parser**
-
-tool: _GNU Bison_\
-grammar definition\
-cpp implementation
-
-**Semantic analyzer**
-    
-**Intermediate representation**
-
-# Back-end
-
-**Code generation**
+In order to build it you need to have doxygen installed on your machine. After this is secured, run `make docs` to generate and open the documentation.
