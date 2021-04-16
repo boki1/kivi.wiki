@@ -13,5 +13,5 @@ The **current** key functionalities supported are:
 * function definitions
 
 ### Additional tools
-* Parsing tree visualization - a layout of the parsing
+* Parsing tree visualization - a layout of the parsing. Example:
 [![Example visualization](https://i.postimg.cc/6qy5p302/dot-file.png)](https://i.postimg.cc/6qy5p302/dot-file.png)
