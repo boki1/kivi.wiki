@@ -6,7 +6,8 @@ Welcome to **The Kivi programming language** wiki!
 
 Shortcuts
 -----------------
-* [Building](https://github.com/boki1/kivi/wiki/Building)
+* [Building Kivi](https://github.com/boki1/kivi/wiki/Building)
+* [Code Documentation](https://github.com/boki1/kivi/wiki/CodeDocumentation)
 * [Features](https://github.com/boki1/kivi/wiki/Features)
 * [Tutorial](https://github.com/boki1/kivi/wiki/Tutorial)
 * [Documentation](https://github.com/boki1/kivi/wiki/Code-Documentation)
